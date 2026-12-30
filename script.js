@@ -12,13 +12,15 @@ const INVITATION = {
   },
   googleFormAction: "https://docs.google.com/forms/d/e/1FAIpQLSd9ZTevViuHTSpcHsspT_hT8-7my2PINSS59RJSjbnlO-Be8A/formResponse",
   photos: [
-    "https://latarjetadigital.com.ar/wp-content/uploads/2026/04/B-LUANAYNAZA2-819x1024.webp",
-    "https://latarjetadigital.com.ar/wp-content/uploads/2026/04/B-LUANAYNAZA4-819x1024.webp",
-    "https://latarjetadigital.com.ar/wp-content/uploads/2026/04/B-LUANAYNAZA5-819x1024.webp"
+    "foto-01-paisaje.jpg",
+    "foto-02-risas.jpg",
+    "foto-03-campo.jpg",
+    "foto-04-abrazo.jpg",
+    "foto-05-camino.jpg"
   ],
   itinerary: [
-    { title: "CEREMONIA", time: "17:30 HS" },
-    { title: "CIVIL", time: "19:00 HS" },
+    { title: "CEREMONIA", time: "17:00 HS" },
+    { title: "SALÓN", time: "19:00 HS" },
     { title: "CENA", time: "20:00 HS" },
     { title: "FIESTA", time: "22:00 HS" }
   ]
