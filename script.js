@@ -12,11 +12,11 @@ const INVITATION = {
   },
   googleFormAction: "https://docs.google.com/forms/d/e/1FAIpQLSd9ZTevViuHTSpcHsspT_hT8-7my2PINSS59RJSjbnlO-Be8A/formResponse",
   photos: [
-    "foto-01-paisaje.jpg",
-    "foto-02-risas.jpg",
-    "foto-03-campo.jpg",
-    "foto-04-abrazo.jpg",
-    "foto-05-camino.jpg"
+    "foto-carrusel-01.webp",
+    "foto-carrusel-02.webp",
+    "foto-carrusel-03.webp",
+    "foto-carrusel-04.webp",
+    "foto-carrusel-05.webp"
   ],
   itinerary: [
     { title: "CEREMONIA", time: "17:00 HS" },
